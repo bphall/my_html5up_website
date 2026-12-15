@@ -113,6 +113,9 @@
     font-size: calc(var(--body) * var(--lede)); line-height: 1.45;
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   }
+  .intro sup.fn { font-size: .6em; line-height: 0; }
+  .intro .footnote { font-size: .78rem; color: var(--dim); margin-top: calc(var(--pgap) * -.5); }
+  .intro .footnote sup { line-height: 0; }
   .intro .hair { border: 0; border-top: 1px solid var(--line); margin: 1.9rem 0 1.3rem; }
   .intro .before {
     color: color-mix(in srgb, var(--ink) var(--ink-2), var(--bg));
@@ -214,8 +217,7 @@
     <p class="lede">For the past several years I have worked on language models
       at large banks, mostly on the problem of usefully leveraging those models
       in a safe and scalable way. I still believe there's an art at play that
-      goes beyond prompting well. A <a href="https://en.wikipedia.org/wiki/Paradigm_shift">paradigm
-      change</a> is coming to how we use models, and they'll be increasingly
+      goes beyond prompting well. A paradigm shift<sup class="fn">*</sup> is coming to how we use models, and they'll be increasingly
       proactive until...who knows. Claude Duet and Codex Dot are first flavors
       of this, but it's my interest to stay closely engaged with them, and
       continue building tools outside the box as the possibilities grow faster
@@ -226,6 +228,8 @@
       and philosophy and computer science, which is where I've lived for years.
       I left Capital One and moved back to NYC in August 2026 to work on
       something new: check back soon.</p>
+    <p class="footnote"><sup>*</sup> Wittgenstein laid a lot of the foundation
+      <a href="https://en.wikipedia.org/wiki/Paradigm_shift">Thomas Kuhn</a> used for that idea in <i>Philosophical Investigations</i>.</p>
 
     <hr class="hair">
 
